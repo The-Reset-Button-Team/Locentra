@@ -1,57 +1,12 @@
-# =========================
-# Build directories
-# =========================
-build/
-cmake-build-*/
-out/
-bin/
-obj/
-
-# =========================
-# CMake generated files
-# =========================
-CMakeCache.txt
-CMakeFiles/
-cmake_install.cmake
-install_manifest.txt
-Makefile
-compile_commands.json
-
-# =========================
-# IDEs / Editors
-# =========================
-.vscode/
-.idea/
-*.code-workspace
-
-# =========================
-# OS files
-# =========================
-.DS_Store
-Thumbs.db
-
-# =========================
-# Temporary / swap files
-# =========================
-*.tmp
-*.temp
-*.swp
-*.swo
-*~
-
-# =========================
-# Debug / profiling output
-# =========================
-*.log
-*.dSYM/
-
-# =========================
-# Locentra generated/private data
-# =========================
-data/documents/*
-data/index/*
-
-# Keep directory structure
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+index/*.sqlite3
+index/*.faiss
+index/*.json
+models/**
+!models/.gitkeep
+data/documents/**
 !data/documents/.gitkeep
-!data/index/.gitkeep
-
+experiments/*.json
