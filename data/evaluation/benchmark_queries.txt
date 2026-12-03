@@ -1,0 +1,4 @@
+What is the purpose of cache memory?
+Explain the main architecture and components.
+How does the system preserve document metadata?
+What are the limitations of dense retrieval?

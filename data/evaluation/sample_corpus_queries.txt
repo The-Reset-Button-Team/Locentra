@@ -1,0 +1,5 @@
+How does cache memory reduce average memory access time?
+Compare BM25 and dense semantic retrieval.
+What are TCP sequence numbers and acknowledgements used for?
+Explain normalization and update anomalies in relational databases.
+How do precision, recall, MRR, and nDCG evaluate retrieval?

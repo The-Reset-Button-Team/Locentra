@@ -1,0 +1,18 @@
+{
+  "corpus_type": "synthetic_test_corpus_not_real_research_sources",
+  "files": 56,
+  "pdf_count": 50,
+  "txt_count": 3,
+  "markdown_count": 3,
+  "pdf_pages": 100,
+  "chunk_count": 115,
+  "embedded_chunks": 0,
+  "chunk_strategy": "heading",
+  "chunk_size": 384,
+  "overlap": 64,
+  "tokenizer": "whitespace approximation for portable ingestion smoke-test metadata",
+  "document_hashes": "intentionally blank so first real model-backed indexing run reprocesses documents with the installed E5 tokenizer",
+  "dense_index_built": false,
+  "reason": "The execution environment does not contain E5 weights or FAISS. Install/download the model, then run `python -m app.cli index --folder data/documents --prune` to create actual local embeddings and FAISS index.",
+  "warning": "Synthetic teaching documents validate software ingestion only. They are not academic publications and cannot support retrieval-quality research claims."
+}
